@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇 — 经典版</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1 class="game-title">贪吃蛇 — 经典版</h1>
+    
+    <div class="info-bar">
+      <div class="info-item">
+        <span class="info-icon">🏆</span>
+        <span>得分: <span id="score">0</span></span>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">👑</span>
+        <span>最高: <span id="high-score">0</span></span>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">📈</span>
+        <span>关卡: <span id="level">1</span></span>
+      </div>
+    </div>
+    
+    <div class="canvas-wrapper">
+      <canvas id="game-canvas" width="400" height="400"></canvas>
+      
+      <div id="game-over-overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2>游戏结束</h2>
+          <p>本局得分: <span id="final-score">0</span></p>
+          <p>最高分: <span id="final-high-score">0</span></p>
+          <p id="new-record" class="hidden">🎉 新纪录！</p>
+          <button id="restart-btn" class="btn">重新开始</button>
+        </div>
+      </div>
+      
+      <div id="pause-overlay" class="pause-overlay hidden">
+        <p>暂停中</p>
+      </div>
+    </div>
+    
+    <div class="controls-hint">
+      <p>↑ ↓ ← → 控制方向 &nbsp;&nbsp; 空格暂停 &nbsp;&nbsp; R 重新开始</p>
+    </div>
+  </div>
+  
+  <script src="game.js"></script>
+</body>
+</html>
